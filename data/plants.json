@@ -1,0 +1,162 @@
+[
+ {
+  "id": 1,
+  "name": "Snake Plant",
+  "light": "Low",
+  "water": "Every 2-3 weeks",
+  "difficulty": "Easy",
+  "petSafe": false,
+  "tips": "Tolerates neglect and dim corners. Let soil dry completely between waterings.",
+  "temperature": "15-29 °C"
+ },
+ {
+  "id": 2,
+  "name": "Pothos",
+  "light": "Low",
+  "water": "Weekly",
+  "difficulty": "Easy",
+  "petSafe": false,
+  "tips": "Trails beautifully from shelves. Droopy leaves mean it is thirsty.",
+  "temperature": "15-30 °C"
+ },
+ {
+  "id": 3,
+  "name": "ZZ Plant",
+  "light": "Low",
+  "water": "Every 2-3 weeks",
+  "difficulty": "Easy",
+  "petSafe": false,
+  "tips": "Stores water in its roots, so overwatering is the main risk.",
+  "temperature": "15-26 °C"
+ },
+ {
+  "id": 4,
+  "name": "Spider Plant",
+  "light": "Medium",
+  "water": "Weekly",
+  "difficulty": "Easy",
+  "petSafe": true,
+  "tips": "Produces baby plantlets you can pot up. Brown tips often mean tap-water minerals.",
+  "temperature": "13-27 °C"
+ },
+ {
+  "id": 5,
+  "name": "Parlor Palm",
+  "light": "Low",
+  "water": "Weekly",
+  "difficulty": "Easy",
+  "petSafe": true,
+  "tips": "A slow, graceful palm that handles shade well.",
+  "temperature": "16-27 °C"
+ },
+ {
+  "id": 6,
+  "name": "Boston Fern",
+  "light": "Medium",
+  "water": "Twice a week",
+  "difficulty": "Moderate",
+  "petSafe": true,
+  "tips": "Loves humidity. Keep soil evenly moist and mist often.",
+  "temperature": "16-24 °C"
+ },
+ {
+  "id": 7,
+  "name": "Peace Lily",
+  "light": "Low",
+  "water": "Weekly",
+  "difficulty": "Easy",
+  "petSafe": false,
+  "tips": "Leaves droop dramatically when thirsty, then recover after a drink.",
+  "temperature": "18-27 °C"
+ },
+ {
+  "id": 8,
+  "name": "Rubber Plant",
+  "light": "High",
+  "water": "Every 1-2 weeks",
+  "difficulty": "Moderate",
+  "petSafe": false,
+  "tips": "Wipe the glossy leaves to keep them dust-free and shiny.",
+  "temperature": "16-27 °C"
+ },
+ {
+  "id": 9,
+  "name": "Monstera",
+  "light": "Medium",
+  "water": "Every 1-2 weeks",
+  "difficulty": "Moderate",
+  "petSafe": false,
+  "tips": "Give it a moss pole to climb. Splits appear as leaves mature.",
+  "temperature": "18-29 °C"
+ },
+ {
+  "id": 10,
+  "name": "Aloe Vera",
+  "light": "High",
+  "water": "Every 3 weeks",
+  "difficulty": "Easy",
+  "petSafe": false,
+  "tips": "Needs a bright window and gritty, fast-draining soil.",
+  "temperature": "13-27 °C"
+ },
+ {
+  "id": 11,
+  "name": "Jade Plant",
+  "light": "High",
+  "water": "Every 2-3 weeks",
+  "difficulty": "Easy",
+  "petSafe": false,
+  "tips": "Thick leaves store water. Water deeply, then let the soil dry.",
+  "temperature": "10-24 °C"
+ },
+ {
+  "id": 12,
+  "name": "Calathea",
+  "light": "Medium",
+  "water": "Weekly",
+  "difficulty": "Hard",
+  "petSafe": true,
+  "tips": "Fussy about water quality and humidity. Use filtered water.",
+  "temperature": "18-27 °C"
+ },
+ {
+  "id": 13,
+  "name": "Fiddle Leaf Fig",
+  "light": "High",
+  "water": "Weekly",
+  "difficulty": "Hard",
+  "petSafe": false,
+  "tips": "Dislikes being moved. Keep it in steady bright light.",
+  "temperature": "16-27 °C"
+ },
+ {
+  "id": 14,
+  "name": "African Violet",
+  "light": "Medium",
+  "water": "Weekly",
+  "difficulty": "Moderate",
+  "petSafe": true,
+  "tips": "Water the soil, not the leaves. Blooms nearly year-round.",
+  "temperature": "16-24 °C"
+ },
+ {
+  "id": 15,
+  "name": "Cast Iron Plant",
+  "light": "Low",
+  "water": "Every 2 weeks",
+  "difficulty": "Easy",
+  "petSafe": true,
+  "tips": "Nearly indestructible and happy in deep shade.",
+  "temperature": "10-29 °C"
+ },
+ {
+  "id": 16,
+  "name": "Money Tree",
+  "light": "Medium",
+  "water": "Every 1-2 weeks",
+  "difficulty": "Moderate",
+  "petSafe": true,
+  "tips": "Water when the top inch of soil is dry and rotate it for even growth.",
+  "temperature": "16-24 °C"
+ }
+]

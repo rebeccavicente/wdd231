@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Plant Pal | Easy Houseplant Care for Beginners</title>
+  <meta name="description" content="Plant Pal helps beginners choose and care for houseplants that match their light, routine, and pets.">
+  <meta name="author" content="Rebecca Vicente">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Plant Pal | Easy Houseplant Care for Beginners">
+  <meta property="og:description" content="Plant Pal helps beginners choose and care for houseplants that match their light, routine, and pets.">
+  <meta property="og:image" content="images/favicon.svg">
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <script type="module" src="js/nav.js"></script>
+</head>
+<body>
+  <header>
+    <a class="logo" href="index.html"><img src="images/favicon.svg" alt="" width="32" height="32">Plant Pal</a>
+    <button class="menu-btn" id="menu-btn" aria-expanded="false" aria-controls="site-nav" aria-label="Menu">&#9776;</button>
+    <nav aria-label="Main"><ul id="site-nav"><li><a href="index.html" aria-current="page">Home</a></li><li><a href="plants.html">Plant Library</a></li><li><a href="care.html">Care Basics</a></li></ul></nav>
+  </header>
+  <main>
+    <section class="hero">
+      <h1>Keep your houseplants happy</h1>
+      <p>Plant Pal matches you with plants that fit your light, your schedule, and your pets.</p>
+      <a class="button" href="plants.html">Browse the plant library</a>
+    </section>
+    <section class="panel">
+      <h2>Plant Match</h2>
+      <p>Tell us about your space and we will point you to plants that suit it.</p>
+      <form action="thanks.html" method="get">
+        <label for="name">Name</label>
+        <input type="text" id="name" name="name" required autocomplete="name">
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" required autocomplete="email">
+        <label for="light">Light in your space</label>
+        <select id="light" name="light" required>
+          <option value="">Choose one</option>
+          <option>Low</option><option>Medium</option><option>High</option>
+        </select>
+        <label for="water">How often can you water?</label>
+        <select id="water" name="water" required>
+          <option value="">Choose one</option>
+          <option>Every few days</option><option>Weekly</option><option>Every 2-3 weeks</option>
+        </select>
+        <fieldset>
+          <legend>Do you have pets?</legend>
+          <label><input type="radio" name="pets" value="Yes" required> Yes</label>
+          <label><input type="radio" name="pets" value="No"> No</label>
+        </fieldset>
+        <button class="button" type="submit">Find my plants</button>
+      </form>
+    </section>
+  </main>
+  <footer>
+    <p>&copy; 2026 Rebecca Vicente | <a href="VIDEO_URL_HERE">Video demonstration</a> | <a href="attributions.html">Attributions</a></p>
+  </footer>
+</body>
+</html>
